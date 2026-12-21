@@ -1,6 +1,6 @@
 # E-Commerce Management API
 
-API REST isolada para categorias, produtos, clientes e pedidos. Usa autenticação JWT no padrão `Bearer`, MySQL e Swagger UI.
+API REST de comércio eletrônico para categorias, produtos, clientes e pedidos, com MySQL e documentação Swagger UI.
 
 ## Deploy de produção: Render + Aiven for MySQL
 
